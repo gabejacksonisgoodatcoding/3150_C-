@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/gabrieljackson/3150/week_3/ICE/ECCastTest'
+relocations:     []
+...
